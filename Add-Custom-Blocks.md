@@ -50,7 +50,8 @@ JSON
 ```
 string_length这是块的类型名称。由于所有块共享相同的命名空间，因此使用由您的category组成的名称（在这种情况下是字符串），后跟块的function （在这种情况下为长度）是很好的。
 
-这定义了以下块：!["string_length" block](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545617711904.png)
+这定义了以下块：
+!["string_length" block](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/length_block.png)
 
 ### Add Toolbox Reference
 
@@ -104,7 +105,9 @@ Generator导入block进行处理，它将输入（上面的VALUE输入）转换�
     </script>
 ```
 创建的toolbox如下：
-![toolbox](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618013477.png)
+
+![toolbox](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/toolbox.png)
+
 如果只是少量的blocks，那么它们可能没有任何category显示（如上面的最小例子）. 在这种简单模式下，所有可用的blocks都显示在工具箱中，workspace上没有滚动条，不需要垃圾桶。
 
 #### Categories
@@ -124,7 +127,9 @@ Generator导入block进行处理，它将输入（上面的VALUE输入）转换�
       </category>
     </xml>
 ```
-![category](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618099799.png)
+
+![category](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/category.png)
+
 类别的存在会改变Blockly的UI来支持更大的应用程序。有滚动条允许无限大的workspace，有垃圾桶，上下文菜单包含更多高级选项，例如添加注释或collapsing折叠 blocks。所有这些功能可以用配置选项 configuration options进行覆盖。
 
 可以使用colour属性（optional）为每个category分配一个颜色,颜色是定义色调的数字（0-360）。
@@ -140,7 +145,7 @@ Generator导入block进行处理，它将输入（上面的VALUE输入）转换�
 ```
 颜色用category左侧的小矩形显示，并将当前选定的category高亮显示为该颜色。
 
-![catogory1](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618158564.png)
+![catogory1](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/category1.png)
 
 #### Dynamic categories
 
@@ -204,10 +209,10 @@ Generator导入block进行处理，它将输入（上面的VALUE输入）转换�
 
 XML可包含自定义blocks或groups of blocks。这里有四个blocks：
 
-1. logic_boolean block:![logic_boolean](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618619077.png)
-2. math_number block，默认显示0 ![math_number](1545618632412](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618632412.png)
-3. controls_for block ，有3个 math_number blocks 和其连接 ![controls_for](1545618645005](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618645005.png)
-4. math_arithmetic block，有2个 math_number shadow blocks和其连接: ![math](1545618659814](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618659814.png)
+1. logic_boolean block:![logic_boolean](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/logic_boolean.png)
+2. math_number block，默认显示0 ![math_number](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/math_number.png)
+3. controls_for block ，有3个 math_number blocks 和其连接 ![controls_for](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/controls_for.png)
+4. math_arithmetic block，有2个 math_number shadow blocks和其连接: ![math](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/math_arithmetic.png)
 
 以下是在工具箱中生成这四个块的代码:
 ```xml
@@ -263,7 +268,9 @@ Shadow blocks不能直接用Code application构建。相反，可以使用常规
 ### Separators
 
 在任何两个类别之间添加</span>标签将创建一个分隔符。
-![separator](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545618771431.png)
+
+![separator](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/span.png)
+
 默认情况下，每个块与其下邻居分开24个像素。这种分离可以使用'gap'属性改变，这将取代默认的差距。
 ```xml
     <xml id="toolbox" style="display: none">
@@ -299,7 +306,9 @@ Shadow blocks不能直接用Code application构建。相反，可以使用常规
     }
     </style>
 ```
-![buttons](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545619016919.png)
+
+![buttons](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/buttons%26labels.png)
+
 您可以指定一个CSS类名称以应用于您的按钮或标签。在上述示例中，第一个标签使用自定义样式，而第二个标签使用默认样式。
 
 按钮应该有回调函数;标签不应该。要为给定按钮设置回调点击，请使用
@@ -319,7 +328,8 @@ Shadow blocks不能直接用Code application构建。相反，可以使用常规
     </xml>
 ```
 可以使用禁用块来限制用户的选择。某些achivements可能会解锁高级块。
-![disabled](C:\Users\wurenji.ZKXS\AppData\Roaming\Typora\typora-user-images\1545619114277.png)
+
+![disabled](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/disabled.png)
 
 ### Changing the Toolbox
 
