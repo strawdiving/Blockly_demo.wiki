@@ -705,21 +705,30 @@ editable field具有自己的事件侦听器，用于输入验证以及产生其
 
 ### Deletable State
 默认情况下，用户可以删除可编辑工作区上的任何块（不是readOnly）。有时使某些块永久固定是有用的。例如，tutorial skeleton code。
+```javascript
 block.setDeletable(false);
+```
 任何块，包括标记为undeletable的块，都可以通过编程方式删除：
+```javascript
 block.dispose();
-
+```
 ### Editable State
+```javascript
 block.setEditable(false);
+```
 当设置为false时，用户将无法更改块的字段（例如下拉列表和文本输入）。块可编辑的工作区中默认可编辑。
 
 
 ### Movable State
+```javascript
 block.setMovable(false);
+```
 当设置为false时，用户将无法直接移动块。作为另一个块的子块的不可移动块可能不会与该块断开连接，如果父项被移动，它将与其父节点一起移动。块在可编辑的工作空间上默认可移动。
 在工作空间上的任何块（甚至不可移动的），可以编程使其移动。在JavaScript中，调用block.moveBy（dx，dy）。除非另有说明，工作区上的块的起始位置默认为（0,0）。
 
 ### Block data
+```javascript
 this.data = '16dcb3a4-bd39-11e4-8dfc-aa07a5b093db';
+```
 数据是附加到块的可选和任意字符串。当保存为XML时，数据字符串存储在<data> </ data>标签中，以便它可以往返回块。使用数据字符串将块与外部资源或任何其他自定义用途相关联。
 如果块被duplicated或复制/粘贴，则数据字符串也被duplicated。Undeletable块不能duplicated或复制/粘贴。
