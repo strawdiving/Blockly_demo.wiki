@@ -77,8 +77,8 @@ statement block通常将具有previous connection 和next connection。nextState
 
 | block type          | example                                                      | description                                                  |
 | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Next Connection     | ![1545642252176](D:\GitHub\Blockly_demo\ReadmeImages\next_connection.png)![1545642311288](D:\GitHub\Blockly_demo\ReadmeImages\mouse_click.png) | 在block的底部创建一个点，以便在其下方堆叠其他语句。具有next connection但没有previous connection的block通常表示一个事件，并且可以配置为render with a hat。 |
-| Previous Connection | ![1545642272327](D:\GitHub\Blockly_demo\ReadmeImages\previous_connection.png) | 在block的顶部创建一个缺口，以便它可以作为a stack of statements进行连接。具有previous connection的block不能具有output connection。 |
+| Next Connection     | ![next_connection](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/next_connection.png)![mouse_click](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/mouse_click.png) | 在block的底部创建一个点，以便在其下方堆叠其他语句。具有next connection但没有previous connection的block通常表示一个事件，并且可以配置为render with a hat。 |
+| Previous Connection | ![previous_connection](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/previous_connection.png) | 在block的顶部创建一个缺口，以便它可以作为a stack of statements进行连接。具有previous connection的block不能具有output connection。 |
 
 Next Connection:
 ``` javascript
@@ -132,11 +132,13 @@ init: function() {
 
 ### Block Inputs
 block具有一个或多个输入，其中每个输入都是可以以连接（connection）结束的标签和字段的序列。有三种类型的输入，对应以下连接类型：
+
 | block type              | description                                                  |
 | ----------------------- | ------------------------------------------------------------ |
 | Value input值输入       | 连接到value block的output connection. 数学运算math_arithmeticn block（加法，减法）是具有两个Value input的block的示例。 |
 | Statement input语句输入 | 连接到statement block的previous connection. while循环的嵌套部分是Statement input的示例。 |
 | Dummy input虚拟输入     | 没有block connection。当block被配置为使用外部值输入时，就像换行。 |
+
 
 ![value_input](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/value_input.png)
 
@@ -176,6 +178,7 @@ interpolation token任一侧的文本都被whitespace-trimmed。使用字符％�
 
 #### Args
 每个消息字符串与相同数字的args数组配对。例如，message0与args0一起使用，插值令牌（％1，％2，...）指的是args数组的对应项目。每个对象都有一个type字符串, 其余的参数取决于类型：
+
 | Fields         | Inputs          |
 | -------------- | --------------- |
 | field_input    | input_value     |
@@ -188,6 +191,7 @@ interpolation token任一侧的文本都被whitespace-trimmed。使用字符％�
 | field_date     |                 |
 | field_label    |                 |
 | field_image    |                 |
+
 每个对象也都有一个alt字段，在Blockly不识别对象的type的情况下，将使用alt对象。例如，如果将名为field_time的新字段添加到Blockly，则使用此字段的block可以使用alt为旧版本的Blockly定义一个field_input后备版本：
 ```javascript
 {
