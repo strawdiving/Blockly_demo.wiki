@@ -411,6 +411,7 @@ Blockly.Blocks['example_nospellcheck'] = {
 ```
 ### Drop-down Field
 下拉列表的的项目列表由a list of two-part lists两部分列表的列表指定。每个内部列表的第一个项目是人可读的名称，第二个是item identifier字符串。在Blockly for Web中，如果所有人类可读的字符串共享一些前缀或后缀，则这些字符串将在下拉列表之前或之后作为标签提取。这允许前缀/后缀标签位置label place适应语言惯例。
+
 ![dropdownField](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/dropdownField.png) 
 
 ```javascript
@@ -472,6 +473,7 @@ Blockly.Blocks['example_checkbox'] = {
 ```
 ### Variable Field
 另一个field元素是可变选择菜单。该字段定义要使用的默认变量名称（在这种情况下为'x'）。如果省略此名称，该变量将是一个新的唯一变量（例如'i'，'j'，'k'...）。
+
 ![variableField](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/variableField.png) 
 
 ```javascript
@@ -500,6 +502,7 @@ Blockly.Blocks['example_variable'] = {
 ```
 ### Colour Picker Field
 允许用户从程序员提供的一组不透明颜色中进行选择。
+
 ![colorPicker](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/colorPicker.png) 
 
 可选地，JavaScript FieldColour构造函数也可以采用第二个参数，该参数成为验证函数或更改处理程序。
@@ -573,7 +576,9 @@ Blockly.Blocks['example_number'] = {
 可选地，JavaScript FieldNumber构造函数也可以获取成为验证函数或更改处理程序的第五个参数。
 
 ### Angle Field
-以图形呈现UI,选择一个角度。![angleField](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/angleField.png) 
+以图形呈现UI,选择一个角度。
+
+![angleField](https://github.com/strawdiving/Blockly_demo/blob/master/ReadmeImages/angleField.png) 
 
 默认情况下，从0°（包括）到360°（独占）逆时针，向右0°，顶端90°。超出的值被包装在这个比例上。使用键盘可以输入任何角度（均匀分数），但用鼠标选择的角度将rounded to 15°。
 可选地，JavaScript FieldAngleInput构造函数也可以采用第二个参数，该参数将成为验证函数或更改处理程序。
